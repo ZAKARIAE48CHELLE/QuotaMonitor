@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quota Monitor</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAQdUlEQVR4Xt1bCXBc1ZU97/3/e2+1JEuy5UXeANmYMctQzMAMpRhwAmPHwVSZGYYMS0hhmBiHLSQzFWLMJBkoQhUhqTAhmBQDVSExNRkWgx0TsAnFNmEJq7wFI7Al2ZKlVu/9/3tv6t6vtlqL7W5hgu1T1Zaqu/317rn33fU9gQphDAQ2tVn89S9sVkLAVPhf/yIY7/rEoVbHD8YyKcRaVf5d82FbCDIWRvJQT/iMkQAgInnRsjY3bH1mmQWs1YdS1EEJML9ZZomLfcHNi0vimGIWQusvQpnTYNAMY6Jggj5HkCVKkQVEFyTeghQbIawNYubj/bzuMhnGwgEXTwyS1s27bTGE4ytgcA3CcjqkAIoaUAbQR8guEAKwBeBI8MbMq12AeQAZ/FjMX9dXkqViAszzbbZYsNkzH/zDAoTkfYjYrUh7QFEpCGEAI0B/9fPWfgm0EmNoSRrGCDjSQswBst5O5N0V4sQN6w5EwigLKBN+OQsvhEBOeQAsiM/Z3CuFYTtQCEobtgQy7s1i7jN3l2Qrf8wwAobM/vyrUR/8OVKuhiY3KHzvf7TBGA0pDBIBC735b4l56380koT9BJSchdmy6GwE5Ga4SkMZASHk0Sb3MJA1WEIhYtkYKCweuR2YAD/UrRJ4b1MEduxPCMlZyHm0349OzY8EWULQEvBMN7z8Sfj17/twGwx5MV+7m9osIVZr2LFvoM6ZhaznHTPCE8iK80oh4UyCCHxLrIam3IY/Yu2THbzbFoUd3QJHNsPl+HZ0m/4oK4DhUKlMErpwnDjx970ku2TtU/R0YgsRtyejqPQxJzyrGgKe1qhxaiECS3x+2iyJLwxSpc0F7DE5zh+j8GUjm7/Al7DJ2MBmP0MS5jS4moyBkpzPjAHKVyiyUqQuMc1/jVMrwYnmZwZjJIokozjZUAIt1iqbPCEXNgU0w6MlUV55+EBP1NpP1GxLQAQELEpOaOOV/hJ/yQCu//IUGSIg5eHOvARtAwp7TXhnUQJY12ezqKlYGI6O8CJKTvFTgmVSBpYlYMVsP1dPK3R2FvFxVxF79rlIZRQTE49aaKy3MW1SEFOaHNh1jl9rZBSUMj4Rh0st5OEgwggiAmCQgMMMWjQLXmfDpBX+8FIST23ux0tvpvDnjwvoTykUXQ12t+RxJRBwBBIxGzOnBHDmKXEsaqtF2+lxn4yUB+X5zzzc8BOhtxfVwdF/hiNr4e4PjFWD97c2sGpsuBmFh5/owQOP7cUb72dQKGoEAxJB2gIW7fUhrbJLMGT6QMHVKBQ0HEfi5NYIvnZRI65Y2oBwwoZKep/OGvysUECZAqSYLVrX7TpsBJjB4CniFjY+14/v3vMxXnsnzUJHI5IFJufnCzs2t2TmvPf5u0A2p5DPa5wyN4rVK6diyfn1vC208q2maoxBwHgeMwqkdeEIGFvg337wERYtb8eftmTRUO+w8FqDHRv9PJDwbIlsQaXvGkTCEg0THLTvzGHpiq1YeeuHKNKWCQul1cGeVDk+NQEkvAxKpAsaF167FXfcvxvxmI1YxILn+UKPF0yGZxAJSdQlbPzk4S5c8PV29PZrS0YscThI+FQEkNkLRyKV01h67VY8ubkPjY0Ok6LG6BaRedP+p3BYHu/pd3qPPhvL2xMR5FgbGxzz3GspXHnL1qch0SXDltCcVIwf4yaAzVUClFZ89YbtePbVJJomOHAplo8Ad6yoGPMM9vV76On3kMkPmUa2oPk9+sz1jJ8vjHb42vUgJtbbbz+5cccVjzzaeaMGCnAk7exxk+DnAeMAe/taG9/9wUd44vk+NDU6KI4hPGmVQl5f0sO05iAu+mINh7cTWkJoqPX/fO+Ah+0dBfzhjRSefTmJnZ8UEI1YHBrL9EsNP6/gir9qntL8nX/59uvfnzHt7Dv/vq3uexhwFTC+0n1cUYDjfI2NTZv6sHD5Fo7fY5k8aZJifkOthRsub8ZlFzZg0pSgnwFSolNqU1LXYTDG93QW8cgTPbj3kS70JhUsEtvXrxZCSGPMHimwommC+aC9vTuz9+WF9ze0hM9jEg7VvzhcUUCQVjMK377nkwMmJyR8b9LDgtPjePFX83DLN6di0gSHY7nX70GlFXRO84t+5/f6PTTELFx/4zT89p7jmSe/17lf+G4hcLmS5o/JrAzEYrHgnb/cfZfKeFlYUo5nK1TtAyicybiNR5/o4ThPaexI7ZeEv+RL9Xj6wTmY3RKC1+PCuH42xw5PCo7l9KLf6T1GQGDPthxW3tHB/sDyK1QJY/YIgSsU1DYoVZfPK3fixHjkR/e/1/5xR34t4rbQ1PmpElUTQAKojMJ/PbYXwSDF+OH+hz4nsz/3jBr8993HwSIPnlWw7YPn87ytIhZ6+xUuvHYLXng9hWhYmnxRw83rXYWiukxBbRfGJISUVLaJvPJUIBCL/Px/eh7VA15BWkRUdQ6xKgJI0yJi4dXXU5zeRsPWsDhPnpuiwIRaC2v+YyaToV19wG0yWBUPCd/n4ctXt+OVdzNobnDQN+Bh5uSgePGxeeb6yxr7clkvHAuK/QOOTFaYhuaa8B0/e3trf5/7CmJUcVVnBVURwM7IFnjihX7O7UfW7mTKA2kPN1/ejJbWCLyMGlN4jutE5qBVsObLhCdfQWFx1pSg+O1Pj1cnn1U39WtfmXSTm+kbsMM0/hlCxAGCQeitn+Q3jqdkrIoA0qjJKLz4ZgqBgPQbG4Mg7RMpVNJeeWEDTOpAwhvIkIQVt5Ea8DiD7O5xsWS5r/mS8DOaA3jmF3Nw3OywVB05M3NacPHV/9w6q7NjIB91qGnjI+e5ulCIhda/sO9NPeB6kMKqJimomAD2xo5Ad3eRS9pQgPzSkCaoZk/nNBaeWYMJU4LQRT1KIYaEj1rYvjOHS1duw6n/+B7O+Kf30Xbp+/i/97NoqrdZ8yT8+gfmYNasMFRKCSGMlolAZPnFExcUi+lsuMwK3Kww0dpI4BePd+8uFvRuBCR1eit2hhUnQkyALdDRVWQnFwoOS1IGQ5ZB21/H/Yb7CG9MZi9CFrbvyOHcK9vRsbuAWMz3IWQ9tXELyZTCjMm+5ln4AQ+W7VeR9E/LxNDfAPilW/ZsKo4Sjbbcva03nSuaT0KObNE5VXFrrQoLMJysUCeHMjsqWctBiySrOH56CEKN9g/knMmCVv9kFws/qTEAxxbcH6AXeXvKDNff14rZs4eEJ0ji1zMiEpbTo9G6SDLnDtNwhAc7Ba9Q1HtZ8ioOb1ROAK1EAANpxZ2ckbk6vRcKStRTest+eogg5s6WyPS4ePXdNGueGh+l3gD/1ODeQUOdDZ1VkGXdH95MimoEJE44IRbO9HvKKfMDgzDFokpX28+tmIBKQCIfrGlFXZ8D1W7kYLN5jVxeDxO+HJwZWkMO8HCgYgL8osFvYJbl5/tBCssVNcfukU8la1GeRqwhgFPnRJDOKAQcub8DRFuBGqTzTwhj4uQgtOt3hUtgdysFXIXUtg8yuWitbbnuqPmFcBxJJ1aqQsUE8Io02FNTlTayDKcoUCgYruqoMzTyc2pwG2Ww6htT0VTvoLvX5QRIKaCnz0MsInH7dVPZhMhShvkXessRZB0dmUxfNjEiFxh0ilY4IBuol1a5UFXM/zjpcf04z9UfFaBj2PsLb6TG3AqU85ucwrx5EWxcMweL22pRE7MRj0qcd2YNNj4wB2ecXsP7nxKqYaAIJAV27Sm+RnWkU/ZhAEDPgKcapzTGgkE5lfv+VUx2Kg6DJCwVM5OaHG5dv9GeRdQeygUos6P+38aXkkh2FlGTsGG8EaYsBXRaYf68KJ68vxV7O4us7abmIKtCp/2u7wjhDeX4qt8trHm853kEYpEcRwH/e+QMM7tyhev+ddaMcFBORoE9dMX982qsxR9SxG2cdUqcW9floZCslsLgh7sKePipHoiYxd8fCSYhq/lF7bOmpgBMXkNn1GjheWBkNBKO2LO3+PS9a97dNr2lJpQp2/+UFAWD6cKisxOnIO4EoA3FoM+GAOZVGXy5rZb79iM9OllBLGrhzge70L0zD3sw0RlNgl8Gk0XRqzQGGwnq98mQZXlJN3XnQx/fG6uvD3sjcgDa/4UC0DojdB556YpTwEFUZQG0N6kWOOv0OA8tMpRxlT2BCKFY3rm3iGtWf4h0VrNpH8gxl+YAY4EPKFjCKCkKL77av+rHa7Z8NKE+NEz7VBN0dg3kV1w5d3Z9nXMWrU3SyL8KVPVlApm1U2Pj6osaeWgx0mHR5xNqbfzv+l6s29ALSVYwxlY4FIw2mpxMsiv/8oLLXvrVnDnNdbkBmh0NIRSyrWI6nbn+kuZlVq0TNp5W1Z5kq5oAElinPHx1aQNPbFKUtZU9hTo7e3pc3LJ8CpYuboA+QFV4KEgpJNKerp0UPLt9wzn/3t7e2VNTY1sOnQMEEI0Y0d1XyC2/tHXW9OmhS5DyjBzHga6qCeBo4Bme1f1w5VQUirSH/TE2Cd+zz8XNVzbjzltnwKkyJo8CDYbzWrbOj1/3/tMLbtq+fXdvIuFICn0hy7bS+/ZlV1877SY77sT59Mc4pulVE0DgtljSwwXn1+Obl0xEb6/L7bGS8Hd9bwaVsZw4Ve6PxwDnvoBOFtXcU2tWlkhomRwI7tjR2fv8w2ddPHF6ZDEGiofuCB8A4yKAQOGMeoN3fKcF5/1dAl27crjlqmbcdasvPD248mh8EAgIaYRkEk6pWdn+u3Nu/uNbn+y8b/Vpp519Zt0qFJSGqc7xlaPiRGgk2IMrIBiWeOj7s/Dr9Qnc8PXJHCUOm/AllEgYcHXr3Nh1HZvOjTfWOedYARklPzGqNq8Cfo3T8bdhZOp2IGg1o8jjzIotw58PCiAsuQ3GD6w4DakSfl/EyAQVBopOrfNJn4qfQk0JRwi4OgmlZomTfrdP8knglldyEKKLj7EcdIA9GmR85BTJJ/BSKl9O9fDPDQmaAmk6yFGN8Axj+PA0sBfzEnzVg88JDq7kLR40ovpjcqWp718MQlA0rp5qOk7PMuIdvgthlpWdEwTWU+uFz9sfq/DPv9JIar0v4h4y4MFzguniBgy4e+FQu6PqlPrIhz8YtTDgplDIPc4Lvm2zpl1k+Az96c8mAfMzmrGB0tBjD3RYmtqlD4r5z3Xz3YjVfMTBvwZnVkEin70HfcVdCFkWHzE/VkCyBIRE0t0Hx/pPPgd321qu0ZgAbuPftkyIUzf3w6ir4Ega3+pqB41HJEoXJsK2hKuuEbOf7OZrgHxkvizel7yimLthA5LuzahxbEhQ7/rotQS+MgOF2oCDvuLtYt76tbzdy+5ADkt4mAT6wknP3I3e4i2I2BaCFo2cvaPKGvxTQx4cKRF3bPQWbhfznll1yEtTJey/PPXBoiUIiZ8ibE9DygWo3vYxeKTxSAL3p/w8xhI2ahyanHYjZ64XJ657tOJrc6NIeOP8RtRaN8LgKoTtRo6lfHFSHznBkuyYBhMBy9/UGdUHiYdQyN8l5j67u+qLk/tJKL86+9bCJiSCi6DMl2AwH9pMhEHkc788ydc3RQ4CNBd8m6/OFnJPkeAkx8GEHzTlg2Osy9P8XseiWuT5yPnnj7Cbw7Qz+/ni1yAqvTxdMUhociL+g49M0NqMabM5p6kQ/w8T5APB0zeQKQAAAABJRU5ErkJggg==">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#5b6670,#9aa5b0);--line:light-dark(#e4e8ec,#262d35);--track:light-dark(#eef1f4,#1d232a);--y:#ffd84a;--warn:#e8890c;--bad:#e5484d;--card:light-dark(#fff,#151a20)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.top{display:flex;align-items:center;gap:10px;padding:10px max(3vw,14px);border-bottom:1px solid var(--line)}
+.top .st{margin-right:auto;font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+button{font:600 14px inherit;font-family:inherit;color:var(--ink);background:var(--track);border:1px solid var(--line);border-radius:8px;padding:0 14px;min-height:34px;cursor:pointer}
+button:hover{border-color:var(--mute)}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:20px max(3vw,14px) 40px}
+.hero{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.tank{border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;background:var(--card)}
+.tank.key{background:var(--y);border-color:var(--y);color:#101418}
+.tank.key .sub{color:#3d3a2a}
+.tank svg{width:108px;height:108px}
+.big{font-size:clamp(32px,6vw,48px);font-weight:800;line-height:1.05;letter-spacing:-.02em}
+.who{font-weight:700;font-size:15px}
+.sub{font-size:13px;color:var(--mute)}
+h2{font-size:20px;margin:0;font-weight:800}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:28px}
+.sec-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding-bottom:10px;border-bottom:2px solid var(--ink);margin-bottom:6px}
+.sec-h .sub{margin-left:auto}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 4.2em;gap:4px 12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.row .n{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row .p{font-weight:800;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{grid-column:1/-1;height:8px;background:var(--track);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ink);border-radius:4px;transition:width .6s}
+.bar i.w{background:var(--warn)}.bar i.b{background:var(--bad)}
+.row .r{grid-column:1/-1;font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.err{background:light-dark(#fff4f4,#2a1517);border:1px solid light-dark(#f3c7c8,#5a2a2d);border-radius:10px;padding:12px 14px;font-size:14px;margin:10px 0}
+.note{font-size:13px;color:var(--mute);margin:10px 0}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}
+.stats div{background:var(--track);border-radius:10px;padding:10px 12px}
+.stats b{display:block;font-size:18px;font-variant-numeric:tabular-nums}
+.fig{position:relative;height:200px;margin-top:10px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:8px}
+.legend span::before{content:"";display:inline-block;width:14px;height:3px;border-radius:2px;margin-right:6px;vertical-align:middle;background:var(--c)}
+.hist{margin-top:32px}
+details{margin-top:28px;border-top:1px solid var(--line);padding-top:14px}
+summary{cursor:pointer;font-weight:700}
+.set{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:14px}
+.set label{font-size:13px;color:var(--mute);display:grid;gap:4px}
+select,input[type=number]{font:16px inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:6px 10px;min-height:40px}
+.chk{display:flex!important;align-items:center;gap:8px}
+.chk input{width:18px;height:18px}
+.off{border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:18px}
+.cockpit{margin-top:28px}
+.cockpit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:12px}
+.acct{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--card)}
+.acct.active{border-color:var(--y);box-shadow:0 0 0 1px var(--y)}
+.acct-h{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.acct-mail{font-weight:700;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;margin-right:auto}
+.badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--y);color:#101418;white-space:nowrap}
+.acct-meta{font-size:12px;color:var(--mute);margin-bottom:4px}
+.install-box{border:1px dashed var(--line);border-radius:14px;padding:16px 20px;margin-top:12px;background:var(--card)}
+.install-box p{margin:0 0 10px;font-size:14px;color:var(--mute)}
+.install-links{display:flex;gap:10px;flex-wrap:wrap}
+.install-links a{display:inline-flex;align-items:center;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--track);color:var(--ink);text-decoration:none;font-size:13px;font-weight:600}
+.install-links a:hover{border-color:var(--mute)}
+@media(max-width:760px){.hero,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.tank{grid-template-columns:minmax(0,1fr)}.tank svg{width:84px;height:84px}}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<div class="top"><span class="st" id="st">Starting...</span><button id="refresh">Refresh</button></div>
+<div class="wrap">
+  <div id="offline"></div>
+  <section class="hero"><div class="tank key" id="hCC"></div><div class="tank" id="hAG"></div></section>
+  <section class="cols">
+    <div><div class="sec-h"><h2>Claude Code</h2><span class="sub" id="ccPlan"></span></div><div id="cc"></div><div id="local"></div></div>
+    <div><div class="sec-h"><h2>Antigravity</h2><span class="sub" id="agPlan"></span></div><div id="ag"></div></div>
+  </section>
+  <section class="cockpit">
+    <div class="sec-h"><h2>Antigravity Cockpit</h2><span class="sub" id="ckPlan"></span></div>
+    <div id="ck"></div>
+  </section>
+  <section class="hist">
+    <div class="sec-h"><h2>Last 24 hours</h2><span class="sub">% left, recorded on each refresh</span></div>
+    <div class="fig"><svg id="chart" aria-label="Quota left over the last 24 hours"></svg></div>
+    <div class="legend"><span style="--c:var(--ink)">Claude 5-hour</span><span style="--c:#8a96a3">Claude weekly</span><span style="--c:var(--warn)">Antigravity lowest model</span></div>
+  </section>
+  <details>
+    <summary>Settings</summary>
+    <div class="set">
+      <label>Refresh every<select id="sInt"><option value="1">1 minute</option><option value="2">2 minutes</option><option value="3">3 minutes</option><option value="5">5 minutes</option><option value="10">10 minutes</option></select></label>
+      <label>Alert when Claude Code has less than (% left)<input id="sCC" type="number" min="1" max="99"></label>
+      <label>Alert when an Antigravity model has less than (% left)<input id="sAG" type="number" min="1" max="99"></label>
+      <label class="chk"><input id="sNotify" type="checkbox">Windows notifications</label>
+      <label class="chk"><input id="sScan" type="checkbox">Count tokens from local Claude Code logs</label>
+      <label class="chk"><input id="sAuto" type="checkbox">Start with Windows (in the tray)</label>
+    </div>
+    <p class="note">Closing this window keeps Quota Monitor running in the tray (bottom-right of the taskbar). Right-click the tray icon to quit. Claude Code limits come from the same endpoint the /usage command reads, using the login Claude Code saved on this PC. Antigravity quotas come from Antigravity's own local service, so Antigravity must be open.</p>
+  </details>
+</div>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const arr = v => Array.isArray(v) ? v : v == null ? [] : [v];
+let data = null, offline = false;
+const fmtDur = ms => { if (!(ms > 0)) return 'now'; const m = Math.round(ms / 60000), d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60), mm = m % 60; return d ? `${d}d ${h}h` : h ? `${h}h ${mm}m` : `${mm}m`; };
+const resetTxt = iso => { if (!iso) return ''; const t = new Date(iso); if (isNaN(t)) return ''; return `Resets in ${fmtDur(t - Date.now())} · ${t.toLocaleString([], { weekday: 'short', hour: '2-digit', minute: '2-digit' })}`; };
+const cls = l => l <= 10 ? 'b' : l <= 25 ? 'w' : '';
+const fmtK = n => n >= 1e6 ? (n / 1e6).toFixed(1) + 'M' : n >= 1e3 ? (n / 1e3).toFixed(1) + 'k' : String(n);
+const nice = s => String(s || '').replace(' - ', ' · ');
+const fmtAgo = iso => {
+  if (!iso) return '';
+  const ms = Date.now() - new Date(iso).getTime();
+  if (!(ms >= 0)) return '';
+  const m = Math.floor(ms / 60000);
+  if (m < 1) return 'just now';
+  if (m < 60) return `${m}m ago`;
+  const h = Math.floor(m / 60);
+  return h < 24 ? `${h}h ago` : `${Math.floor(h / 24)}d ago`;
+};
+
+function gauge(left, onYellow) {
+  const v = Math.max(0, Math.min(100, left ?? 0)), r = 46, c = 2 * Math.PI * r * 0.75, ink = onYellow ? '#101418' : 'currentColor';
+  const col = left == null ? 'transparent' : v <= 10 ? '#e5484d' : v <= 25 ? '#e8890c' : ink;
+  return `<svg viewBox="0 0 112 112" aria-hidden="true"><g transform="rotate(135 56 56)">
+    <circle cx="56" cy="56" r="${r}" fill="none" stroke="${onYellow ? 'rgba(16,20,24,.15)' : 'var(--track)'}" stroke-width="12" stroke-dasharray="${c} 999" stroke-linecap="round"/>
+    <circle cx="56" cy="56" r="${r}" fill="none" stroke="${col}" stroke-width="12" stroke-dasharray="${c * v / 100} 999" stroke-linecap="round" style="transition:stroke-dasharray .6s"/></g>
+    <text x="56" y="98" text-anchor="middle" font-size="11" font-weight="700" fill="${onYellow ? '#3d3a2a' : 'var(--mute)'}">E · F</text></svg>`;
+}
+const row = (name, left, reset, extra) => `<div class="row"><span class="n" title="${esc(name)}">${esc(name)}</span><span class="p">${left == null ? '–' : Math.round(left) + '%'}</span>
+  <div class="bar"><i class="${cls(left)}" style="width:${Math.max(0, Math.min(100, left ?? 0))}%"></i></div><span class="r">${esc([extra, resetTxt(reset)].filter(Boolean).join(' · ') || ' ')}</span></div>`;
+
+function render() {
+  $('#offline').innerHTML = offline ? `<div class="off"><b>Quota Monitor isn't running.</b> Start it from the Start menu or the desktop shortcut, then this window will update by itself.</div>` : '';
+  const st = data?.state || {};
+  const cc = st.cc, ag = st.ag, rows = arr(cc?.rows), models = arr(ag?.models);
+  const five = rows.find(r => r.key === 'five_hour'), week = rows.find(r => r.key === 'seven_day');
+  const min = models.reduce((a, b) => !a || b.left < a.left ? b : a, null);
+  $('#hCC').innerHTML = gauge(five?.left, true) + `<div><div class="who">Claude Code · 5-hour session</div><div class="big">${five ? Math.round(five.left) + '% left' : '–'}</div>
+    <div class="sub">${esc(five ? resetTxt(five.reset) : st.ccErr ? 'Not available, see below' : 'Waiting for data')}${week ? ' · weekly ' + Math.round(week.left) + '% left' : ''}</div></div>`;
+  $('#hAG').innerHTML = gauge(min?.left) + `<div><div class="who">Antigravity · lowest model</div><div class="big">${min ? Math.round(min.left) + '% left' : '–'}</div>
+    <div class="sub">${esc(min ? min.name + ' · ' + resetTxt(min.reset) : st.agErr ? 'Not available, see below' : 'Waiting for data')}</div></div>`;
+  $('#ccPlan').textContent = cc?.plan ? 'Plan: ' + cc.plan[0].toUpperCase() + cc.plan.slice(1) : '';
+  const ex = cc?.extra;
+  $('#cc').innerHTML = (st.ccErr ? `<div class="err">${esc(st.ccErr)}${st.ccStale ? ' Showing the last numbers received.' : ''}</div>` : '') +
+    rows.map(r => row(nice(r.name), r.left, r.reset)).join('') +
+    (ex ? row('Extra usage this month', ex.utilization != null ? 100 - ex.utilization : null, null, ex.limit != null ? `${((ex.used || 0) / 100).toFixed(2)} of ${(ex.limit / 100).toFixed(2)} used` : '') : '');
+  const l = st.local;
+  $('#local').innerHTML = l ? `<div class="stats"><div><span class="sub">Tokens, last 5h</span><b>${fmtK(+l.t5 || 0)}</b></div><div><span class="sub">Replies, last 5h</span><b>${+l.msgs5 || 0}</b></div><div><span class="sub">Tokens, last 24h</span><b>${fmtK(+l.t24 || 0)}</b></div></div><p class="note">From local Claude Code logs on this PC, cache reads included.</p>` : '';
+  const agTag = ag?.source === 'statedb' && ag?.updatedAt ? ` · synced ${fmtAgo(ag.updatedAt)}` : ag?.source === 'cockpit' && ag?.updatedAt ? ` · cached ${fmtAgo(ag.updatedAt)}` : '';
+  $('#agPlan').textContent = nice(ag?.plan) + agTag;
+  $('#ag').innerHTML = (st.agErr ? `<div class="err">${esc(st.agErr)}</div>` : '') + models.map(m => row(m.name, m.left, m.reset)).join('');
+  const ck = st.cockpit, ckAccs = arr(ck?.accounts);
+  $('#ckPlan').textContent = ckAccs.length ? `${ckAccs.length} account${ckAccs.length === 1 ? '' : 's'}` + (ck.updatedAt ? ` · updated ${fmtAgo(ck.updatedAt)}` : '') : '';
+  $('#ck').innerHTML = st.cockpitErr ? `<div class="err">${esc(st.cockpitErr)}</div>` :
+    st.cockpitMissing ? `<div class="install-box"><p><b>Antigravity Cockpit</b> is not installed on this PC. Install it to monitor multiple Google accounts and cached quota history here:</p><div class="install-links"><a href="https://open-vsx.org/extension/jlcodes/antigravity-cockpit" target="_blank" rel="noopener">Install from Open VSX</a><a href="https://github.com/jlcodes99/vscode-antigravity-cockpit" target="_blank" rel="noopener">View on GitHub</a></div></div>` :
+    ckAccs.length ? `<div class="cockpit-grid">${ckAccs.map(a => {
+      const ms = arr(a.models);
+      return `<div class="acct${a.isCurrent ? ' active' : ''}">
+        <div class="acct-h"><span class="acct-mail" title="${esc(a.email)}">${esc(a.email)}</span>${a.isCurrent ? '<span class="badge">Active</span>' : ''}</div>
+        <div class="acct-meta">${a.minLeft != null ? `Lowest: ${Math.round(a.minLeft)}%` : 'No data'}${a.updatedAt ? ` · cached ${fmtAgo(a.updatedAt)}` : ''}</div>
+        ${ms.map(m => row(m.name, m.left, m.reset)).join('')}
+      </div>`;
+    }).join('')}</div>` : '<p class="note">No Cockpit accounts found.</p>';
+  const at = st.at ? new Date(st.at) : null;
+  $('#st').textContent = offline ? 'Not running' : data?.busy ? 'Refreshing…' : at ? `Updated ${at.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })} · every ${data.settings?.interval ?? 3} min` : 'Loading…';
+  drawChart();
+}
+const chart = $('#chart');
+function drawChart() {
+  const W = chart.clientWidth, H = chart.clientHeight; if (!W || !H) return;
+  const now = Date.now(), t0 = now - 24 * 3600e3, pts = arr(data?.hist).filter(p => p && p.t >= t0), pl = W < 520 ? 28 : 36, pb = 22;
+  const X = t => pl + (t - t0) / (now - t0) * (W - pl - 6), Y = v => 6 + (100 - v) / 100 * (H - pb - 6);
+  let g = '';
+  for (const v of [0, 50, 100]) g += `<line x1="${pl}" x2="${W - 6}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${pl - 6}" y="${Y(v) + 4}" text-anchor="end" font-size="11" fill="var(--mute)">${v}%</text>`;
+  for (let h = 0; h <= 24; h += W < 520 ? 12 : 6) g += `<text x="${X(t0 + h * 3600e3)}" y="${H - 4}" text-anchor="${h === 24 ? 'end' : h === 0 ? 'start' : 'middle'}" font-size="11" fill="var(--mute)">${h === 24 ? 'now' : '-' + (24 - h) + 'h'}</text>`;
+  const line = (k, c, w) => { const p = pts.filter(q => q[k] != null); if (!p.length) return ''; return `<polyline fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" points="${p.map(q => X(q.t).toFixed(1) + ',' + Y(+q[k]).toFixed(1)).join(' ')}"/>`; };
+  chart.innerHTML = g + line('cw', '#8a96a3', 2) + line('ag', 'var(--warn)', 2) + line('c5', 'var(--ink)', 2.5) + (pts.length ? '' : `<text x="${W / 2}" y="${H / 2}" text-anchor="middle" font-size="13" fill="var(--mute)">The trace fills in as the app refreshes</text>`);
+}
+const ro = new ResizeObserver(drawChart); ro.observe(chart);
+
+const post = (path, body) => fetch(path, { method: 'POST', headers: { 'X-QM': '1', 'Content-Type': 'application/json' }, body: body ? JSON.stringify(body) : '{}' });
+let settingsLoaded = false;
+async function poll() {
+  try {
+    const r = await fetch('/api/state', { cache: 'no-store' }); data = await r.json(); offline = false;
+    if (!settingsLoaded && data.settings) { settingsLoaded = true; const s = data.settings;
+      $('#sInt').value = String(s.interval ?? 3); $('#sCC').value = s.ccAlert ?? 20; $('#sAG').value = s.agAlert ?? 20;
+      $('#sNotify').checked = !!s.notify; $('#sScan').checked = !!s.scan; $('#sAuto').checked = !!s.autostart; }
+  } catch { offline = true; }
+  render();
+}
+$('#refresh').onclick = async () => { try { await post('/api/refresh'); $('#st').textContent = 'Refreshing…'; } catch {} setTimeout(poll, 1500); };
+const save = () => post('/api/settings', { interval: +$('#sInt').value, ccAlert: Math.max(1, Math.min(99, +$('#sCC').value || 20)), agAlert: Math.max(1, Math.min(99, +$('#sAG').value || 20)),
+  notify: $('#sNotify').checked, scan: $('#sScan').checked, autostart: $('#sAuto').checked }).then(() => setTimeout(poll, 1200)).catch(() => {});
+for (const id of ['#sInt', '#sCC', '#sAG', '#sNotify', '#sScan', '#sAuto']) $(id).addEventListener('change', save);
+poll(); setInterval(poll, 5000);
+}
+</script>
+</body>
+</html>
